@@ -20,7 +20,7 @@ Boston, MA &nbsp;·&nbsp; [sfdimarco.github.io](https://sfdimarco.github.io) &nb
 ### [geo-runtime](https://github.com/sfdimarco/geo-runtime): a file format that is its own runtime
 A `.geo` program is a bounded instruction set whose memory cost is read from its header before it runs. Rust compiled to WebAssembly, zero imports, zero-copy into WebGL2.
 - A 2,320-byte program expands to a 305 KiB, 5,787-vertex character in 0.20 ms.
-- 7.0x and 7.5x faster than the JavaScript builder it replaced, timed in the same run, with 0 index mismatches.
+- 7.0x to 7.5x faster than the JavaScript builder it replaced, timed in the same run (7.3x over 15 rounds on Dec 17, 2026), with 0 index mismatches.
 - Fuzzed with 4,000 mutated programs: 732 accepted and run, 0 traps, 0 overruns.
 - Comes with an MCP server whose tools hand an AI agent a summary, never a 46,296-float mesh.
 
