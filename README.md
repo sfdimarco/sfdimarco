@@ -25,13 +25,13 @@ A `.geo` program is a bounded instruction set whose memory cost is read from its
 - Comes with an MCP server whose tools hand an AI agent a summary, never a 46,296-float mesh.
 
 ### [geo-benchmarks](https://github.com/sfdimarco/geo-benchmarks): head-to-head, with parity gates
-No speed number counts until every engine returns the identical answer.
+No speed number counts until the engines agree: exact checksums for the spatial index, a visual match of at least 0.98 for rendering.
 - 65,536 moving entities, 1,000 steps, 5 runs, identical checksums: 18.2 µs per step vs 46.8 µs for a uniform grid, 4.87 ms for an R*-tree and 76.6 ms for SQLite, with 0 heap allocations.
 - 4,096 animated vector shapes at 1080p: 0.256 ms per frame vs 29.0 ms for ThorVG WebGL2, 43.4 ms for SVG and 166 ms for Lottie, from a 4,915-byte WASM runtime.
 
 ### [SpatialToleranceCompression](https://github.com/sfdimarco/SpatialToleranceCompression): a quadtree grammar, codec and vision tokens
 - GEO grammar: 4-bit masks program fractal geometry over time, with 35 example scripts.
-- `.geoi`, a Morton-ordered quadtree image codec in Go with progressive decode. Measured against JPEG at equal quality: larger on photos, 10–23% smaller by SSIM on very sparse line art.
+- `.geoi`, a Morton-ordered quadtree image codec in Go (progressive decode is still in progress). Measured against JPEG at equal quality: larger on photos, 10–23% smaller by SSIM on very sparse line art.
 - Quadtree vision tokens: a ViT kept 60.8% top-1 on ImageNet-R with 160 of 256 tokens (61.3% with all 256), and 81.37% vs 82.83% after one epoch of fine-tuning.
 
 ### [origin-selective-intelligence](https://github.com/sfdimarco/origin-selective-intelligence): when does information pay for itself?
@@ -42,11 +42,11 @@ Digital evolution experiments that grew out of a `.geo` sandbox, with matched co
 ---
 
 ## Tools and the show
-- **[GeoV-Studio](https://github.com/sfdimarco/GeoV-Studio):** rig, pose, key, cut and score a short film in one self-contained HTML file.
+- **[GeoV-Studio](https://github.com/sfdimarco/GeoV-Studio):** rig, pose, key, cut and score a short film in your browser, with nothing to install.
 - **[sfdimarco.github.io](https://github.com/sfdimarco/sfdimarco.github.io):** home of Mook and Mush, the animated series I make with these tools.
 
 ## More
-- **[universe-wasm](https://github.com/sfdimarco/universe-wasm):** Rust/WASM Barnes-Hut N-body simulator testing QJL force caching.
+- **[universe-wasm](https://github.com/sfdimarco/universe-wasm):** Rust/WASM Barnes-Hut N-body simulator with a measured test of quantized force caching.
 - **[origin-ocean](https://github.com/sfdimarco/origin-ocean):** reconstructing dissolved oxygen and ocean currents, scored against held-out observations.
 - **[research](https://github.com/sfdimarco/research-):** white papers on synesthetic interface design, emergent behavior and visual coding for K–8.
 - **[baby0](https://github.com/sfdimarco/baby0):** a Rust agent that learns by exploring a recursive quadtree.
